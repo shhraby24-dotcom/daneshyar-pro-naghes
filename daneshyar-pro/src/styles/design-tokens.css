@@ -1,0 +1,187 @@
+/**
+ * دانش‌یار پرو - Design Tokens (سیستم متغیرهای طراحی)
+ * 
+ * این فایل پایه تمام تم‌های برنامه است.
+ * برای اضافه کردن تم جدید (مثلاً Ocean)، فقط کافی است
+ * یک بلوک .theme-ocean اضافه کنی که این متغیرها را override کند.
+ * 
+ * @module styles/design-tokens
+ */
+
+/* ============================================================
+   🌙 تم تاریک (پیش‌فرض)
+   ============================================================ */
+:root,
+[data-theme="dark"],
+html:not(.light) {
+  /* رنگ‌های پس‌زمینه */
+  --color-bg-primary: #0f172a;
+  --color-bg-secondary: #1e293b;
+  --color-bg-tertiary: #334155;
+  --color-bg-elevated: #1e293b;
+  --color-bg-subtle: rgba(30, 41, 59, 0.5);
+  
+  /* رنگ‌های متن */
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #cbd5e1;
+  --color-text-tertiary: #94a3b8;
+  --color-text-muted: #64748b;
+  --color-text-inverse: #0f172a;
+  
+  /* رنگ‌های حاشیه */
+  --color-border-default: #334155;
+  --color-border-subtle: #1e293b;
+  --color-border-strong: #475569;
+  
+  /* رنگ‌های اصلی برند */
+  --color-brand-primary: #6366f1;
+  --color-brand-primary-hover: #4f46e5;
+  --color-brand-primary-light: rgba(99, 102, 241, 0.1);
+  
+  --color-brand-accent: #f59e0b;
+  --color-brand-accent-hover: #d97706;
+  --color-brand-accent-light: rgba(245, 158, 11, 0.1);
+  
+  /* رنگ‌های معنایی */
+  --color-success: #10b981;
+  --color-success-light: rgba(16, 185, 129, 0.1);
+  --color-error: #ef4444;
+  --color-error-light: rgba(239, 68, 68, 0.1);
+  --color-warning: #f59e0b;
+  --color-warning-light: rgba(245, 158, 11, 0.1);
+  --color-info: #3b82f6;
+  --color-info-light: rgba(59, 130, 246, 0.1);
+  
+  /* سایه‌ها */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.4);
+  --shadow-glow-primary: 0 0 20px rgba(99, 102, 241, 0.3);
+  --shadow-glow-accent: 0 0 20px rgba(245, 158, 11, 0.3);
+  
+  /* فاصله‌ها */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  
+  /* گردی گوشه‌ها */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  
+  /* انیمیشن‌ها */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 400ms ease;
+  
+  /* زنجیره‌ها */
+  --font-sans: 'Vazirmatn', system-ui, sans-serif;
+  --font-mono: 'Courier New', monospace;
+}
+
+/* ============================================================
+   ☀️ تم روشن
+   ============================================================ */
+html.light,
+[data-theme="light"] {
+  --color-bg-primary: #fafbfc;
+  --color-bg-secondary: #ffffff;
+  --color-bg-tertiary: #f1f5f9;
+  --color-bg-elevated: #ffffff;
+  --color-bg-subtle: rgba(241, 245, 249, 0.8);
+  
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #334155;
+  --color-text-tertiary: #64748b;
+  --color-text-muted: #94a3b8;
+  --color-text-inverse: #f1f5f9;
+  
+  --color-border-default: #e5e7eb;
+  --color-border-subtle: #f1f5f9;
+  --color-border-strong: #cbd5e1;
+  
+  --color-brand-primary: #6366f1;
+  --color-brand-primary-hover: #4f46e5;
+  --color-brand-primary-light: rgba(99, 102, 241, 0.08);
+  
+  --color-brand-accent: #f59e0b;
+  --color-brand-accent-hover: #d97706;
+  --color-brand-accent-light: rgba(245, 158, 11, 0.08);
+  
+  --color-success: #10b981;
+  --color-success-light: rgba(16, 185, 129, 0.08);
+  --color-error: #ef4444;
+  --color-error-light: rgba(239, 68, 68, 0.08);
+  --color-warning: #f59e0b;
+  --color-warning-light: rgba(245, 158, 11, 0.08);
+  --color-info: #3b82f6;
+  --color-info-light: rgba(59, 130, 246, 0.08);
+  
+  --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 10px 25px rgba(15, 23, 42, 0.1);
+  --shadow-xl: 0 20px 40px rgba(15, 23, 42, 0.15);
+  --shadow-glow-primary: 0 0 15px rgba(99, 102, 241, 0.15);
+  --shadow-glow-accent: 0 0 15px rgba(245, 158, 11, 0.15);
+}
+
+/* ============================================================
+   🌊 تم اقیانوسی (Ocean) - پایه برای آینده
+   ============================================================ */
+[data-theme="ocean"] {
+  --color-bg-primary: #0a1929;
+  --color-bg-secondary: #132f4c;
+  --color-bg-tertiary: #1e4976;
+  --color-bg-elevated: #173a5e;
+  
+  --color-text-primary: #e3f2fd;
+  --color-text-secondary: #b3d9f2;
+  --color-text-tertiary: #7fb3d5;
+  
+  --color-brand-primary: #00bcd4;
+  --color-brand-primary-hover: #0097a7;
+  --color-brand-accent: #4dd0e1;
+  
+  --shadow-glow-primary: 0 0 20px rgba(0, 188, 212, 0.4);
+  --shadow-glow-accent: 0 0 20px rgba(77, 208, 225, 0.4);
+}
+
+/* ============================================================
+   🌌 تم آسمانی (Sky) - پایه برای آینده
+   ============================================================ */
+[data-theme="sky"] {
+  --color-bg-primary: #0c1b33;
+  --color-bg-secondary: #1a2f4f;
+  --color-bg-tertiary: #2a4165;
+  
+  --color-text-primary: #e8f0f9;
+  --color-text-secondary: #b8c9dc;
+  
+  --color-brand-primary: #5c9ded;
+  --color-brand-primary-hover: #3a7fc9;
+  --color-brand-accent: #ffc857;
+  
+  --shadow-glow-primary: 0 0 20px rgba(92, 157, 237, 0.4);
+}
+
+/* ============================================================
+   🌲 تم جنگلی (Forest) - پایه برای آینده
+   ============================================================ */
+[data-theme="forest"] {
+  --color-bg-primary: #1a2e1a;
+  --color-bg-secondary: #2d4a2d;
+  --color-bg-tertiary: #3f653f;
+  
+  --color-text-primary: #e8f5e9;
+  --color-text-secondary: #c8e6c9;
+  
+  --color-brand-primary: #66bb6a;
+  --color-brand-primary-hover: #43a047;
+  --color-brand-accent: #a5d6a7;
+}
